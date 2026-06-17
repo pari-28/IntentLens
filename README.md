@@ -2,11 +2,28 @@
 
 ### See What Customers Want Before They Say It
 
+![React](https://img.shields.io/badge/React-19-blue)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue)
+![Vite](https://img.shields.io/badge/Vite-Frontend-purple)
+![Status](https://img.shields.io/badge/Status-Prototype-green)
+![Hackathon](https://img.shields.io/badge/TeXpedition-2026-orange)
+
+## 🔗 Links
+
+- 🌐 Live Demo: https://intent-lens.vercel.app/
+- 💻 Repository: https://github.com/pari-28/IntentLens
+
 IntentLens is an AI-powered Customer Journey Intelligence Platform designed to help marketers deliver hyper-personalized experiences at scale.
 
 Traditional recommendation systems focus on clicks, views, and purchases. IntentLens goes beyond isolated interactions by analyzing complete customer journeys to uncover hidden preferences, purchase barriers, budget affinity, brand affinity, and purchase intent.
 
 Built as part of the **TeXpedition 2026 Hackathon**, IntentLens demonstrates how AI can transform customer behavior into actionable marketing intelligence.
+
+## 🚀 Preview
+
+### Landing Experience
+
+![IntentLens Hero](IntentLens_Submission_Assets/hero.png)
 
 ---
 
@@ -92,6 +109,14 @@ Visualize:
 
 ---
 
+## 📊 Interactive AI Dashboard
+
+### Real-Time Customer Intelligence Dashboard
+
+![IntentLens Dashboard](IntentLens_Submission_Assets/dashboard.png)
+
+---
+
 ## Demo Scenarios
 
 ### 🎧 Earbud Shopper
@@ -140,7 +165,7 @@ IntentLens identifies:
 
 ---
 
-## Future Scope
+## Future Enhancements
 
 - Real-time behavioral analytics
 - AI-generated customer personas
