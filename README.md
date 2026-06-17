@@ -2,17 +2,6 @@
 
 ### See What Customers Want Before They Say It
 
-![React](https://img.shields.io/badge/React-19-blue)
-![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue)
-![Vite](https://img.shields.io/badge/Vite-Frontend-purple)
-![Status](https://img.shields.io/badge/Status-Prototype-green)
-![Hackathon](https://img.shields.io/badge/TeXpedition-2026-orange)
-
-## 🔗 Links
-
-- 🌐 Live Demo: https://intent-lens.vercel.app/
-- 💻 Repository: https://github.com/pari-28/IntentLens
-
 IntentLens is an AI-powered Customer Journey Intelligence Platform designed to help marketers deliver hyper-personalized experiences at scale.
 
 Traditional recommendation systems focus on clicks, views, and purchases. IntentLens goes beyond isolated interactions by analyzing complete customer journeys to uncover hidden preferences, purchase barriers, budget affinity, brand affinity, and purchase intent.
@@ -163,6 +152,12 @@ IntentLens identifies:
 - Framer Motion
 - Responsive UI Design
 
+![React](https://img.shields.io/badge/React-19-blue)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue)
+![Vite](https://img.shields.io/badge/Vite-Frontend-purple)
+![Status](https://img.shields.io/badge/Status-Prototype-green)
+![Hackathon](https://img.shields.io/badge/TeXpedition-2026-orange)
+
 ---
 
 ## Future Enhancements
@@ -193,6 +188,13 @@ IntentLens enables organizations to:
 **How can marketers leverage AI to hyper-personalize at scale?**
 
 IntentLens answers this challenge by transforming customer behavior into actionable intelligence and helping marketers understand not only what customers do, but why they do it.
+
+---
+
+## 🔗 Links
+
+- 🌐 Live Demo: https://intent-lens.vercel.app/
+- 💻 Repository: https://github.com/pari-28/IntentLens
 
 ---
 
