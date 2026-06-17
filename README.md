@@ -12,7 +12,7 @@ Built as part of the **TeXpedition 2026 Hackathon**, IntentLens demonstrates how
 
 ### Landing Experience
 
-![IntentLens Hero](IntentLens_Submission_Assets/hero.png)
+![IntentLens Hero](IntentLens_Submission_Assets/01_Hero_Landing_Page.jpg)
 
 ---
 
@@ -102,7 +102,7 @@ Visualize:
 
 ### Real-Time Customer Intelligence Dashboard
 
-![IntentLens Dashboard](IntentLens_Submission_Assets/dashboard.png)
+![IntentLens Dashboard](IntentLens_Submission_Assets/06_AI_Intent_Analysis_Dashboard.jpg)
 
 ---
 
