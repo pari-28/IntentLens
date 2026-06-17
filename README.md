@@ -1,20 +1,178 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# IntentLens
 
-# Run and deploy your AI Studio app
+### See What Customers Want Before They Say It
 
-This contains everything you need to run your app locally.
+IntentLens is an AI-powered Customer Journey Intelligence Platform designed to help marketers deliver hyper-personalized experiences at scale.
 
-View your app in AI Studio: https://ai.studio/apps/66f571c8-8e6b-4718-b5d4-ba841ad9a54c
+Traditional recommendation systems focus on clicks, views, and purchases. IntentLens goes beyond isolated interactions by analyzing complete customer journeys to uncover hidden preferences, purchase barriers, budget affinity, brand affinity, and purchase intent.
 
-## Run Locally
+Built as part of the **TeXpedition 2026 Hackathon**, IntentLens demonstrates how AI can transform customer behavior into actionable marketing intelligence.
 
-**Prerequisites:**  Node.js
+---
 
+## Problem Statement
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Modern customers interact with hundreds of products before making a purchasing decision.
+
+They:
+
+- Search
+- Browse
+- Compare
+- Revisit products
+- Add items to wishlists
+- Add products to carts
+- Leave without purchasing
+
+Despite this abundance of behavioral data, marketers often struggle to answer:
+
+- What does the customer actually want?
+- Why haven't they converted?
+- What should be shown next?
+- What is preventing the purchase?
+
+Most existing systems understand actions.
+
+**IntentLens understands intent.**
+
+---
+
+## Solution
+
+IntentLens analyzes customer behavioral signals to identify:
+
+- Hidden Preferences
+- Budget Affinity
+- Brand Affinity
+- Purchase Readiness
+- Purchase Barriers
+- Next Best Actions
+
+The platform converts raw customer interactions into meaningful marketing intelligence, enabling businesses to deliver more relevant and personalized experiences.
+
+---
+
+## Key Features
+
+### Customer Journey Intelligence
+
+Analyze complete customer journeys rather than isolated interactions.
+
+### Intent Detection Engine
+
+Identify customer intent using behavioral patterns such as:
+
+- Product views
+- Repeat visits
+- Wishlist activity
+- Cart additions
+- Product comparisons
+
+### Dynamic Customer Profiles
+
+Generate real-time customer intelligence profiles based on behavioral signals.
+
+### Purchase Readiness Analysis
+
+Measure how close a customer is to making a purchase decision.
+
+### AI-Powered Recommendations
+
+Generate actionable marketing recommendations tailored to each customer.
+
+### Interactive Dashboard
+
+Visualize:
+
+- Intent Score
+- Budget Range
+- Brand Affinity
+- Purchase Barrier
+- Next Best Action
+
+---
+
+## Demo Scenarios
+
+### 🎧 Earbud Shopper
+
+A customer explores multiple earbuds and repeatedly interacts with a pink variant despite limited availability.
+
+IntentLens identifies:
+
+- Hidden color preference
+- Budget preference
+- Brand affinity
+- High purchase intent
+
+### 👗 Fashion Shopper
+
+A customer browses over 100 dresses, revisits selected items, and adds products to wishlists without purchasing.
+
+IntentLens identifies:
+
+- Style preferences
+- Color preferences
+- Budget constraints
+- Purchase barriers
+
+### 💰 Budget Buyer
+
+A highly price-sensitive shopper repeatedly interacts with discount offers, coupons, and lower-priced products.
+
+IntentLens identifies:
+
+- Coupon affinity
+- Budget sensitivity
+- Purchase likelihood
+- Optimal marketing actions
+
+---
+
+## Tech Stack
+
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- Framer Motion
+- Responsive UI Design
+
+---
+
+## Future Scope
+
+- Real-time behavioral analytics
+- AI-generated customer personas
+- Integration with e-commerce platforms
+- Predictive purchase modeling
+- Cross-platform customer intelligence
+- Real-time marketing automation
+
+---
+
+## Impact
+
+IntentLens enables organizations to:
+
+- Improve customer understanding
+- Increase conversion rates
+- Reduce cart abandonment
+- Improve marketing ROI
+- Deliver hyper-personalized experiences at scale
+
+---
+
+## Project Theme
+
+**How can marketers leverage AI to hyper-personalize at scale?**
+
+IntentLens answers this challenge by transforming customer behavior into actionable intelligence and helping marketers understand not only what customers do, but why they do it.
+
+---
+
+## Team
+
+**Pari Sangamnerkar**
+
+Built for **TeXpedition 2026 Hackathon**
