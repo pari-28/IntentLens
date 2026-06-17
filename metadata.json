@@ -1,0 +1,6 @@
+{
+  "name": "IntentLens",
+  "description": "AI-powered Customer Journey Intelligence Platform that decodes customer intent behind actions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
